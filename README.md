@@ -29,7 +29,7 @@ LabVIEW 2024
 
 ### Running the plugins with the custom device
 
-- [VeriStand 2024 or later](https://www.ni.com/en-us/support/downloads/software-products/download.veristand.html)
+- [VeriStand 2024 to VeriStand 2026](https://www.ni.com/en-us/support/downloads/software-products/download.veristand.html) (VeriStand 2024-2026 is built on .NET Framework)
 - [NI-VISA 2024 Q2 or later](https://www.ni.com/en-us/support/downloads/drivers/download.ni-visa.html)
 - Optional (if using RDMA): [NI-RDMA 2024Q1 or later](https://www.ni.com/fi-fi/support/downloads/drivers/download.ni-rdma.html)
 - [Data Sharing Framework Custom Device](https://github.com/ni/niveristand-data-sharing-framework-custom-device/releases)
